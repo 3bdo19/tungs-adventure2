@@ -1,0 +1,47 @@
+[gd_scene load_steps=5 format=3 uid="uid://b733imi77bmh2"]
+
+[ext_resource type="Texture2D" uid="uid://du1quh6mmxcmp" path="res://parallax_demon_woods_pack/layers/parallax-demon-woods-bg.png" id="1_8ealg"]
+[ext_resource type="Texture2D" uid="uid://escgpq8nj3ck" path="res://parallax_demon_woods_pack/layers/parallax-demon-woods-far-trees.png" id="2_045b3"]
+[ext_resource type="Texture2D" uid="uid://qm807vcp73bi" path="res://parallax_demon_woods_pack/layers/parallax-demon-woods-mid-trees.png" id="3_877ka"]
+[ext_resource type="Texture2D" uid="uid://bxgfutst4ma3d" path="res://parallax_demon_woods_pack/layers/parallax-demon-woods-close-trees.png" id="4_7qyrx"]
+
+[node name="Bg" type="ParallaxBackground"]
+scale = Vector2(3, 3)
+transform = Transform2D(3, 0, 0, 3, 0, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.8, 0.794118)
+texture = ExtResource("1_8ealg")
+centered = false
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="."]
+motion_scale = Vector2(0.1, 1)
+motion_mirroring = Vector2(370, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer"]
+texture_filter = 1
+position = Vector2(2.66667, 0)
+scale = Vector2(0.644144, 0.794118)
+texture = ExtResource("2_045b3")
+centered = false
+
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="."]
+motion_scale = Vector2(0.2, 1)
+motion_mirroring = Vector2(384, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer2"]
+texture_filter = 1
+position = Vector2(0, -2.66667)
+scale = Vector2(0.648649, 0.803922)
+texture = ExtResource("3_877ka")
+centered = false
+
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="."]
+motion_scale = Vector2(0.3, 1)
+motion_mirroring = Vector2(384, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer3"]
+texture_filter = 1
+scale = Vector2(0.648649, 0.8)
+texture = ExtResource("4_7qyrx")
+centered = false

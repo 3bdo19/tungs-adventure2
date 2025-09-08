@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://be055ffllcsgq"]
+
+[ext_resource type="AudioStream" uid="uid://dyiitde41txu1" path="res://exploration.ogg" id="1_5bm8d"]
+
+[node name="BGmusic" type="AudioStreamPlayer2D"]
+stream = ExtResource("1_5bm8d")
+autoplay = true

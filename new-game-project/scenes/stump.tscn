@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3 uid="uid://s6tip0cbq6f3"]
+
+[ext_resource type="Texture2D" uid="uid://bvqejbr4vfpwx" path="res://stump.png" id="1_kompw"]
+
+[node name="stump" type="Area2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+scale = Vector2(4, 4)
+texture = ExtResource("1_kompw")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+scale = Vector2(4, 4)
+polygon = PackedVector2Array(14.25, -13.5, 7.5, -12.75, -1.5, -3.5, -8.5, -10, -10.25, -6.25, -17.75, 5.75, -20, 14, 20, 14, 18.25, 2, 15, -5)

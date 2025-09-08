@@ -1,0 +1,26 @@
+[gd_scene load_steps=7 format=3 uid="uid://c3gcs8hj3622t"]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_v7p8x"]
+[ext_resource type="PackedScene" uid="uid://b733imi77bmh2" path="res://scenes/bg.tscn" id="2_wjap8"]
+[ext_resource type="PackedScene" uid="uid://b5pwnh1tmyrnl" path="res://original scenes/ground.tscn" id="4_4doxv"]
+[ext_resource type="PackedScene" uid="uid://duhcf6qcow4q" path="res://scenes/dino.tscn" id="4_5adjn"]
+[ext_resource type="PackedScene" uid="uid://yfncwl2monb2" path="res://scenes/CANVAS LAYER.tscn" id="5_jcqv3"]
+[ext_resource type="PackedScene" path="res://scenes/game_over.tscn" id="6_5htg7"]
+
+[node name="Main" type="Node"]
+script = ExtResource("1_v7p8x")
+
+[node name="Bg" parent="." instance=ExtResource("2_wjap8")]
+
+[node name="dino" parent="." instance=ExtResource("4_5adjn")]
+position = Vector2(143, 487)
+
+[node name="Ground" parent="." instance=ExtResource("4_4doxv")]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(576, 324)
+
+[node name="HUD" parent="." instance=ExtResource("5_jcqv3")]
+
+[node name="GameOver" parent="." instance=ExtResource("6_5htg7")]
+process_mode = 2
